@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6q0053/T/v1
+canonical_location: https://kanripo.org/bkk/KR6q0053/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 臨濟錄
+  identifiers:
+    krp: KR6q0053
+  tags:
+    kr-categories: KR6q
+    tls-internal:
+    - core
+    - swl
+    - tr-en
+    tls-dates: dat04100
+  source:
+    repository: tls-texts
+    path: data/tls/KR6q0053.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR6q0053_001-T.yaml, hash: 'sha256:28432d3b7e46967e772066e0a5aa7f3486618a52d0b23a8409a653a3239b7248'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0053_001-T.markers.yaml, hash: 'sha256:b50923de3557066faad46d2747dcbc0e0a1d1cda0c9190044a58a575312b68ff'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0495a.4-h
+    span:
+    - front
+    - 0
+    - 295
+  label: 臨濟慧照玄公大宗師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0495a.51-h
+    span:
+    - front
+    - 295
+    - 925
+  label: 臨濟慧照玄公大宗師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0495c.12-h
+    span:
+    - front
+    - 925
+    - 1506
+  label: 臨濟慧照玄公大宗師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0496a.44-h
+    span:
+    - front
+    - 1506
+    - 1793
+  label: 鎮州臨濟慧照禪師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0496b.32-h
+    span:
+    - body
+    - 0
+    - 9661
+  label: 鎮州臨濟慧照禪師語錄
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0503a.45-h
+    span:
+    - body
+    - 9661
+    - 11612
+  label: 勘辨
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0504b.82-h
+    span:
+    - body
+    - 11612
+    - 14559
+  label: 行錄
+  type: section
+  level: 1
+hash: sha256:5f501910f4e4c1472c5e1d38bf1c098657e8f52da90462e2ebcc888dadd38c89

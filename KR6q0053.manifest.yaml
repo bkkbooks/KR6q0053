@@ -1,0 +1,104 @@
+canonical_identifier: bkk:krp/KR6q0053/v1
+canonical_location: https://kanripo.org/bkk/KR6q0053/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 臨濟錄
+  identifiers:
+    alt_id:
+    - T47n1985
+  tags:
+    kr-categories: KR6q
+    tls-internal:
+    - core
+    - swl
+    - tr-en
+    tls-dates: dat04100
+  source:
+    repository: tls-texts
+    path: data/tls/KR6q0053.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR6q0053_001.yaml, hash: 'sha256:a35d0abd8271c98d910fd02d9040653503ba1160bb640159853b9e5e113fa9c0'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0053_001.markers.yaml, hash: 'sha256:f0bc8dd5ed77b8a3773f4445d3b9e7484f73d4be14d296ce48077cc411f96825'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0495a.4-h
+    span:
+    - front
+    - 0
+    - 295
+  label: 臨濟慧照玄公大宗師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0495a.51-h
+    span:
+    - front
+    - 295
+    - 925
+  label: 臨濟慧照玄公大宗師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0495c.12-h
+    span:
+    - front
+    - 925
+    - 1506
+  label: 臨濟慧照玄公大宗師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0496a.44-h
+    span:
+    - front
+    - 1506
+    - 1793
+  label: 鎮州臨濟慧照禪師語錄序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0496b.32-h
+    span:
+    - body
+    - 0
+    - 9661
+  label: 鎮州臨濟慧照禪師語錄
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0503a.45-h
+    span:
+    - body
+    - 9661
+    - 11612
+  label: 勘辨
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0053_T_001-0504b.82-h
+    span:
+    - body
+    - 11612
+    - 14559
+  label: 行錄
+  type: section
+  level: 1
+hash: sha256:d71fc384bb6c0de96c6931e43b5d1fd50bfe32231df9de3bb9f26742036fc25e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
