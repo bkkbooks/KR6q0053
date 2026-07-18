@@ -24,7 +24,7 @@ assets:
   parts:
   - {seq: 1, filename: KR6q0053_001.yaml, hash: 'sha256:48f3e1b70ba620a1917fa0b1694af39bd85d517ccf1878ed0f0f05db2173b7da'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0053_001.markers.yaml, hash: 'sha256:43bbaabac08a998089bc7e4cfdc58d3ad7d2a97f5070ae08a4cd6a671380a32a'}
+  - {seq: 1, role: markers, filename: assets/KR6q0053_001.markers.yaml, hash: 'sha256:68d109c1466d9069c2e2baef35d579588fa5ed4c6bef3ee2714cf2ea64ea33b7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -96,7 +96,7 @@ table_of_contents:
   label: 行錄
   type: section
   level: 1
-hash: sha256:da0227bb85fe355291cf9c0a261408efc82a41e7def6f2987c35a2a727bdb6a6
+hash: sha256:b8d15fb334a4a3d45642b480c3db7d7dbd4816c97beaca8647fb30ef8ea39498
 editions:
 - short: T
 mappings:
